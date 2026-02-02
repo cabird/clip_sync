@@ -1,5 +1,5 @@
 // Service worker with better update handling
-const CACHE_NAME = 'clipboard-sync-v1.13.0';
+const CACHE_NAME = 'clipboard-sync-v1.13.1';
 const urlsToCache = [
   './',
   './index.html',

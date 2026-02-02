@@ -13,7 +13,7 @@ Version numbering scheme:
 - **Minor** (1.X.0) - New features, significant improvements
 - **Major** (X.0.0) - Breaking changes, major refactors
 
-Current version: **v1.12.4**
+Current version: **v1.13.1**
 
 ## Project Structure
 
@@ -32,7 +32,7 @@ clip_sync/
 ## Key Information
 
 ### GitHub Pages Deployment
-- Hosted at: https://www.cabird.com/clip_sync/
+- Hosted at: https://cabird.github.io/clip_sync/
 - Deployed from main branch, root directory
 - All app files now in root (no subdirectory)
 

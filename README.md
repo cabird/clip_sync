@@ -4,7 +4,7 @@ A simple, secure clipboard syncing tool that works across all your devices - no 
 
 **🔒 Your data stays private:** Everything runs in your browser and syncs to YOUR personal storage (Pantry Cloud or GitHub Gist). No one else can see your clipboard data - not even us!
 
-**Try it now:** [https://www.cabird.com/clip_sync](https://www.cabird.com/clip_sync)
+**Try it now:** [https://cabird.github.io/clip_sync](https://cabird.github.io/clip_sync)
 
 ![Clip Sync Main Interface](clip_sync_main.png)
 
@@ -49,7 +49,7 @@ Clip Sync now supports two storage backends:
 ### Option 1: Pantry Cloud (Recommended - Easier!)
 
 **First Device Setup:**
-1. Visit [https://www.cabird.com/clip_sync](https://www.cabird.com/clip_sync)
+1. Visit [https://cabird.github.io/clip_sync](https://cabird.github.io/clip_sync)
 2. The app will default to Pantry Cloud storage
 3. Click the settings icon (⚙️)
 4. Click the help icon next to "Pantry ID" for instructions
@@ -80,7 +80,7 @@ Clip Sync now supports two storage backends:
 
 #### 2. Set Up Clip Sync with GitHub
 
-1. Visit [https://www.cabird.com/clip_sync](https://www.cabird.com/clip_sync)
+1. Visit [https://cabird.github.io/clip_sync](https://cabird.github.io/clip_sync)
 2. Click the settings icon (⚙️)
 3. Change "Storage Backend" to "GitHub Gist"
 4. Paste your GitHub token
@@ -95,7 +95,7 @@ To sync between devices, simply enter the same GitHub token on each device. The 
 
 ### Install on iPhone/iPad
 
-1. Open Safari and go to [https://www.cabird.com/clip_sync](https://www.cabird.com/clip_sync)
+1. Open Safari and go to [https://cabird.github.io/clip_sync](https://cabird.github.io/clip_sync)
 2. Tap the Share button (square with arrow)
 3. Scroll down and tap "Add to Home Screen"
 4. Name it "Clip Sync" and tap "Add"
@@ -103,7 +103,7 @@ To sync between devices, simply enter the same GitHub token on each device. The 
 
 ### Install on Android
 
-1. Open Chrome and go to [https://www.cabird.com/clip_sync](https://www.cabird.com/clip_sync)
+1. Open Chrome and go to [https://cabird.github.io/clip_sync](https://cabird.github.io/clip_sync)
 2. Tap the menu (three dots)
 3. Tap "Add to Home screen"
 4. Name it "Clip Sync" and tap "Add"
@@ -112,7 +112,7 @@ To sync between devices, simply enter the same GitHub token on each device. The 
 ### Install on Windows/Mac/Linux
 
 #### Chrome/Edge:
-1. Visit [https://www.cabird.com/clip_sync](https://www.cabird.com/clip_sync)
+1. Visit [https://cabird.github.io/clip_sync](https://cabird.github.io/clip_sync)
 2. Click the install icon in the address bar (or menu → "Install Clip Sync")
 3. Click "Install"
 4. The app will open in its own window
